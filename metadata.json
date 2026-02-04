@@ -1,0 +1,8 @@
+{
+  "name": "AI Utils Reuse SOP Visualizer",
+  "description": "An interactive dashboard visualizing the Standard Operating Procedure (SOP) for AI agents to scan, analyze, and reuse existing code from utility libraries.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
